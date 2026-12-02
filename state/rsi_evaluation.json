@@ -1,7 +1,7 @@
 {
  "evaluation": {
   "since": "1990-01",
-  "months": 443,
+  "months": 444,
   "recessions": [
    {
     "recession_start": "1990-08",
@@ -109,7 +109,7 @@
    "PANIC": 0.023
   },
   "mean_rsi_in_recession_months": 0.462,
-  "mean_rsi_outside_recessions": -0.342,
+  "mean_rsi_outside_recessions": -0.343,
   "note": "Revised-data replay with release lags; four recessions since 1990 is far too few to call any threshold calibrated."
  },
  "legacy": [
