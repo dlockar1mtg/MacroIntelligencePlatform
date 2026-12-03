@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.5073,
- "rsi_unsuppressed": -0.5073,
+ "rsi": -0.5062,
+ "rsi_unsuppressed": -0.5062,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -14,7 +14,7 @@
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.2593,
+   "score": -0.2525,
    "coverage": 1.0
   },
   "real_economy": {
@@ -29,7 +29,7 @@
   },
   "market": {
    "weight": 0.1,
-   "score": -0.0186,
+   "score": -0.0247,
    "coverage": 1.0
   },
   "consumer": {
@@ -63,7 +63,7 @@
    "unit": "initial claims (4-week avg) per 1,000 payroll jobs",
    "within_weight": 0.35,
    "system_weight": 0.3,
-   "value": 1.2331,
+   "value": 1.23,
    "score": -1.0,
    "observation_month": "2026-11",
    "status": "OK",
@@ -97,9 +97,9 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.6732,
+   "value": 0.74,
    "score": 0.0,
-   "observation_month": "2026-11",
+   "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
    "contribution": 0.0,
    "anchors": {
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.4814,
-   "score": -0.5186,
-   "observation_month": "2026-11",
+   "value": 3.495,
+   "score": -0.505,
+   "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0648,
+   "contribution": -0.0631,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": 0.0928,
-   "score": -0.0186,
+   "value": 0.1233,
+   "score": -0.0247,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0019,
+   "contribution": -0.0025,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
@@ -212,8 +212,8 @@
  ],
  "overlays": {
   "inflation_energy_shock": {
-   "value": 50.57,
-   "observation_month": "2026-11",
+   "value": 49.59,
+   "observation_month": "2026-12",
    "unit": "WTI crude, % change on a year earlier",
    "in_rsi": false,
    "flag": "SHOCK"
