@@ -1,20 +1,20 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.5062,
- "rsi_unsuppressed": -0.5062,
+ "rsi": -0.3361,
+ "rsi_unsuppressed": -0.3361,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
  "systems": {
   "labor": {
    "weight": 0.3,
-   "score": -0.9307,
+   "score": -0.4507,
    "coverage": 1.0
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.2525,
+   "score": -0.255,
    "coverage": 1.0
   },
   "real_economy": {
@@ -29,7 +29,7 @@
   },
   "market": {
    "weight": 0.1,
-   "score": -0.0247,
+   "score": 0.2425,
    "coverage": 1.0
   },
   "consumer": {
@@ -46,11 +46,11 @@
    "unit": "thousand jobs a month (3-month average)",
    "within_weight": 0.4,
    "system_weight": 0.3,
-   "value": 137.0,
-   "score": -0.8267,
-   "observation_month": "2026-10",
+   "value": 47.0,
+   "score": 0.3733,
+   "observation_month": "2026-11",
    "status": "OK",
-   "contribution": -0.0992,
+   "contribution": 0.0448,
    "anchors": {
     "expansion": 150,
     "stress": 0
@@ -63,7 +63,7 @@
    "unit": "initial claims (4-week avg) per 1,000 payroll jobs",
    "within_weight": 0.35,
    "system_weight": 0.3,
-   "value": 1.23,
+   "value": 1.2307,
    "score": -1.0,
    "observation_month": "2026-11",
    "status": "OK",
@@ -80,9 +80,9 @@
    "unit": "percentage points (3-month average above its 12-month low)",
    "within_weight": 0.25,
    "system_weight": 0.3,
-   "value": -0.0,
+   "value": -0.0333,
    "score": -1.0,
-   "observation_month": "2026-10",
+   "observation_month": "2026-11",
    "status": "OK",
    "contribution": -0.075,
    "anchors": {
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.495,
-   "score": -0.505,
+   "value": 3.49,
+   "score": -0.51,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0631,
+   "contribution": -0.0638,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": 0.1233,
-   "score": -0.0247,
+   "value": -1.2124,
+   "score": 0.2425,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0025,
+   "contribution": 0.0243,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
