@@ -3,15 +3,17 @@
  "model_version": "1.0.0",
  "research_version": "1.0.0-R",
  "current": {
-  "as_of_date": "2026-12-08",
+  "as_of_date": "2026-12-09",
   "research": {
    "version": "1.0.0-R",
    "abi": 55.0,
    "label": "ELEVATED",
    "label_text": "Elevated",
-   "status": "RESEARCH_UNVERIFIED",
+   "status": "STALE",
    "missing": [],
-   "stale": [],
+   "stale": [
+    "semis_inventory_build"
+   ],
    "contributions": {
     "capex_vs_revenue_growth": 20.0,
     "capex_intensity": 10.0,
@@ -63,7 +65,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "AMZN",
@@ -82,7 +84,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "GOOGL",
@@ -101,7 +103,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "META",
@@ -120,7 +122,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 69
+       "age_days": 70
       }
      ]
     }
@@ -155,7 +157,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "AMZN",
@@ -174,7 +176,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "GOOGL",
@@ -193,7 +195,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 69
+       "age_days": 70
       },
       {
        "ticker": "META",
@@ -212,7 +214,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 69
+       "age_days": 70
       }
      ]
     }
@@ -225,9 +227,9 @@
     "unit": "percentage points",
     "value": -78.9739,
     "score": 0,
-    "status": "OK",
+    "status": "STALE",
     "detail": {
-     "status": "OK",
+     "status": "STALE",
      "value": -78.973865,
      "mean_inventory_growth": 0.748503,
      "mean_revenue_growth": 1.538242,
@@ -244,7 +246,7 @@
         "0001045810-26-000075",
         "0001045810-26-000075"
        ],
-       "age_days": 135
+       "age_days": 136
       },
       {
        "ticker": "AMD",
@@ -258,7 +260,7 @@
         "0000002488-26-000191",
         "0000002488-26-000191"
        ],
-       "age_days": 73
+       "age_days": 74
       },
       {
        "ticker": "AVGO",
@@ -272,7 +274,7 @@
         "0001730168-26-000080",
         "0001730168-26-000080"
        ],
-       "age_days": 128
+       "age_days": 129
       },
       {
        "ticker": "MU",
@@ -286,9 +288,10 @@
         "0000723125-26-000023",
         "0000723125-26-000023"
        ],
-       "age_days": 96
+       "age_days": 97
       }
-     ]
+     ],
+     "oldest_quarter_age_days": 136
     }
    },
    {
@@ -297,25 +300,25 @@
     "name": "Magnificent Seven concentration",
     "weight": 0.2,
     "unit": "percent of S&P 500",
-    "value": 31.3953,
+    "value": 31.5444,
     "score": 75,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 31.395315,
+     "value": 31.544419,
      "source": "SPY daily holdings (official S&P 500 weights)",
-     "holdings_as_of": "As of 04-Dec-2026",
+     "holdings_as_of": "As of 07-Dec-2026",
      "weights": {
-      "AAPL": 8.005296,
-      "NVDA": 5.327524,
-      "MSFT": 5.29945,
-      "AMZN": 3.96231,
-      "GOOGL": 2.653998,
-      "META": 2.188513,
-      "GOOG": 2.122562,
-      "TSLA": 1.835662
+      "AAPL": 8.170979,
+      "MSFT": 5.45552,
+      "NVDA": 5.074074,
+      "AMZN": 4.014407,
+      "GOOGL": 2.705353,
+      "META": 2.298841,
+      "GOOG": 2.162895,
+      "TSLA": 1.66235
      },
-     "members": 503
+     "members": 504
     }
    },
    {
@@ -324,33 +327,33 @@
     "name": "Valuation premium vs own 10-year history",
     "weight": 0.15,
     "unit": "percent",
-    "value": -42.2286,
+    "value": -41.2173,
     "score": 0,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": -42.228552,
+     "value": -41.217269,
      "companies": {
       "NVDA": {
        "status": "OK",
-       "pe": 16.544879,
+       "pe": 16.417194,
        "baseline_pe": 58.222774,
        "baseline_months": 120,
-       "premium_pct": -71.583492
+       "premium_pct": -71.802797
       },
       "MSFT": {
        "status": "OK",
-       "pe": 23.933716,
+       "pe": 24.889353,
        "baseline_pe": 33.924267,
        "baseline_months": 120,
-       "premium_pct": -29.449569
+       "premium_pct": -26.632598
       },
       "AVGO": {
        "status": "OK",
-       "pe": 39.568878,
+       "pe": 39.801021,
        "baseline_pe": 53.2216,
        "baseline_months": 111,
-       "premium_pct": -25.652596
+       "premium_pct": -25.216412
       }
      },
      "companies_used": 3,
@@ -363,14 +366,14 @@
     "name": "Nasdaq-100 breadth",
     "weight": 0.1,
     "unit": "percent of members",
-    "value": 46.4646,
+    "value": 47.4747,
     "score": 100,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 46.464646,
-     "date": "2026-12-07",
-     "above": 46,
+     "value": 47.474747,
+     "date": "2026-12-08",
+     "above": 47,
      "members_counted": 99,
      "members_listed": 101,
      "survivorship": "today's Nasdaq-100 members"
@@ -382,18 +385,18 @@
     "name": "Earnings estimate revisions",
     "weight": 0.1,
     "unit": "percent",
-    "value": 20.9654,
+    "value": 20.9897,
     "score": 0,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 20.965363,
-     "collected_on": "2026-12-08",
+     "value": 20.989736,
+     "collected_on": "2026-12-09",
      "companies": {
       "MSFT": {
-       "ntm_now": 21.92763,
-       "ntm_90d_ago": 20.496171,
-       "revision_pct": 6.984031,
+       "ntm_now": 21.939081,
+       "ntm_90d_ago": 20.506638,
+       "revision_pct": 6.985267,
        "fy0_end": "2027-06-30",
        "same_fiscal_year_revision_pct": {
         "0y": 1.67574,
@@ -402,12 +405,12 @@
        "analysts": 33
       },
       "NVDA": {
-       "ntm_now": 15.576281,
-       "ntm_90d_ago": 11.542544,
-       "revision_pct": 34.946695,
+       "ntm_now": 15.595421,
+       "ntm_90d_ago": 11.552659,
+       "revision_pct": 34.994206,
        "fy0_end": "2027-01-31",
        "same_fiscal_year_revision_pct": {
-        "0y": 3.686063,
+        "0y": 3.692294,
         "+1y": 27.740588
        },
        "analysts": 52
@@ -492,9 +495,9 @@
      43.06,
      73.61
     ],
-    "qqq_12m": 27.87,
+    "qqq_12m": 27.9,
     "qqq_maxdd_12m": -14.2,
-    "soxx_12m": 62.18
+    "soxx_12m": 62.15
    }
   },
   "qqq_drawdowns_20pct": [
@@ -539,7 +542,7 @@
   "status": "OK",
   "method": "today's official SPY weights carried back by each company's market-cap change",
   "survivorship": "today's S&P 500 members throughout",
-  "companies": 503,
+  "companies": 504,
   "price_change_only": [
    "AJG",
    "AMCR",
@@ -604,10 +607,10 @@
   ],
   "price_change_only_count": 109,
   "check_against_official": {
-   "reconstructed_latest": 32.575363,
+   "reconstructed_latest": 32.536272,
    "reconstructed_month": "2026-11",
-   "official_today": 31.395315
+   "official_today": 31.544419
   }
  },
- "taken_at_utc": "2026-12-08T03:09:20+00:00"
+ "taken_at_utc": "2026-12-09T00:17:27+00:00"
 }
