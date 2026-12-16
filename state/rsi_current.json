@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.2428,
- "rsi_unsuppressed": -0.2428,
+ "rsi": -0.2396,
+ "rsi_unsuppressed": -0.2396,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -14,7 +14,7 @@
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.1845,
+   "score": -0.1718,
    "coverage": 1.0
   },
   "real_economy": {
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.631,
-   "score": -0.369,
+   "value": 3.6564,
+   "score": -0.3436,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0461,
+   "contribution": -0.043,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -182,7 +182,7 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": -6.1637,
+   "value": -5.1703,
    "score": 1.0,
    "observation_month": "2026-12",
    "status": "OK",
@@ -212,7 +212,7 @@
  ],
  "overlays": {
   "inflation_energy_shock": {
-   "value": 47.13,
+   "value": 43.54,
    "observation_month": "2026-12",
    "unit": "WTI crude, % change on a year earlier",
    "in_rsi": false,
