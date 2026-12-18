@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.2141,
- "rsi_unsuppressed": -0.2141,
+ "rsi": -0.2499,
+ "rsi_unsuppressed": -0.2499,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -14,7 +14,7 @@
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.1621,
+   "score": -0.1608,
    "coverage": 1.0
   },
   "real_economy": {
@@ -29,12 +29,12 @@
   },
   "market": {
    "weight": 0.1,
-   "score": 0.5393,
+   "score": 0.2528,
    "coverage": 1.0
   },
   "consumer": {
    "weight": 0.05,
-   "score": 1.0,
+   "score": 0.85,
    "coverage": 1.0
   }
  },
@@ -97,7 +97,7 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.6017,
+   "value": 0.6008,
    "score": 0.0,
    "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.6758,
-   "score": -0.3242,
+   "value": 3.6785,
+   "score": -0.3215,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0405,
+   "contribution": -0.0402,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": -2.6964,
-   "score": 0.5393,
+   "value": -1.2642,
+   "score": 0.2528,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": 0.0539,
+   "contribution": 0.0253,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
@@ -199,11 +199,11 @@
    "unit": "University of Michigan consumer sentiment",
    "within_weight": 1.0,
    "system_weight": 0.05,
-   "value": 48.0,
-   "score": 1.0,
-   "observation_month": "2026-10",
+   "value": 51.5,
+   "score": 0.85,
+   "observation_month": "2026-11",
    "status": "OK",
-   "contribution": 0.05,
+   "contribution": 0.0425,
    "anchors": {
     "expansion": 70,
     "stress": 50
