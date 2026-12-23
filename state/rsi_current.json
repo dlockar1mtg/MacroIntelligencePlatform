@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.2614,
- "rsi_unsuppressed": -0.2614,
+ "rsi": -0.2806,
+ "rsi_unsuppressed": -0.2806,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -14,12 +14,12 @@
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.1653,
+   "score": -0.1681,
    "coverage": 1.0
   },
   "real_economy": {
    "weight": 0.2,
-   "score": -0.2469,
+   "score": -0.2756,
    "coverage": 1.0
   },
   "liquidity": {
@@ -29,7 +29,7 @@
   },
   "market": {
    "weight": 0.1,
-   "score": 0.2203,
+   "score": 0.092,
    "coverage": 1.0
   },
   "consumer": {
@@ -97,7 +97,7 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.596,
+   "value": 0.5944,
    "score": 0.0,
    "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.6693,
-   "score": -0.3307,
+   "value": 3.6637,
+   "score": -0.3363,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.0413,
+   "contribution": -0.042,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -148,11 +148,11 @@
    "unit": "building permits, 3-month average, % change on a year earlier",
    "within_weight": 0.4,
    "system_weight": 0.2,
-   "value": -9.1207,
-   "score": 0.8828,
+   "value": -8.5828,
+   "score": 0.811,
    "observation_month": "2026-11",
    "status": "OK",
-   "contribution": 0.0706,
+   "contribution": 0.0649,
    "anchors": {
     "expansion": 5.0,
     "stress": -10.0
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": -1.1015,
-   "score": 0.2203,
+   "value": -0.4602,
+   "score": 0.092,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": 0.022,
+   "contribution": 0.0092,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
@@ -212,7 +212,7 @@
  ],
  "overlays": {
   "inflation_energy_shock": {
-   "value": 43.54,
+   "value": 43.81,
    "observation_month": "2026-12",
    "unit": "WTI crude, % change on a year earlier",
    "in_rsi": false,
