@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.2806,
- "rsi_unsuppressed": -0.2806,
+ "rsi": -0.299,
+ "rsi_unsuppressed": -0.299,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -14,7 +14,7 @@
   },
   "financial": {
    "weight": 0.25,
-   "score": -0.1681,
+   "score": -0.1715,
    "coverage": 1.0
   },
   "real_economy": {
@@ -29,7 +29,7 @@
   },
   "market": {
    "weight": 0.1,
-   "score": 0.092,
+   "score": -0.0836,
    "coverage": 1.0
   },
   "consumer": {
@@ -63,7 +63,7 @@
    "unit": "initial claims (4-week avg) per 1,000 payroll jobs",
    "within_weight": 0.35,
    "system_weight": 0.3,
-   "value": 1.191,
+   "value": 1.1803,
    "score": -1.0,
    "observation_month": "2026-12",
    "status": "OK",
@@ -97,7 +97,7 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.5944,
+   "value": 0.5929,
    "score": 0.0,
    "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
@@ -114,11 +114,11 @@
    "unit": "high-yield option-adjusted spread, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 3.6637,
-   "score": -0.3363,
+   "value": 3.6571,
+   "score": -0.3429,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": -0.042,
+   "contribution": -0.0429,
    "anchors": {
     "expansion": 3.0,
     "stress": 5.0
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": -0.4602,
-   "score": 0.092,
+   "value": 0.4179,
+   "score": -0.0836,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": 0.0092,
+   "contribution": -0.0084,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
