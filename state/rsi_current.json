@@ -97,7 +97,7 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.5929,
+   "value": 0.5922,
    "score": 0.0,
    "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
