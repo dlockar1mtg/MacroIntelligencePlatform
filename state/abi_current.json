@@ -3,7 +3,7 @@
  "model_version": "1.0.0",
  "research_version": "1.0.0-R",
  "current": {
-  "as_of_date": "2026-12-28",
+  "as_of_date": "2026-12-29",
   "research": {
    "version": "1.0.0-R",
    "abi": 52.5,
@@ -63,7 +63,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "AMZN",
@@ -82,7 +82,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "GOOGL",
@@ -101,7 +101,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "META",
@@ -120,7 +120,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 89
+       "age_days": 90
       }
      ]
     }
@@ -155,7 +155,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "AMZN",
@@ -174,7 +174,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "GOOGL",
@@ -193,7 +193,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 89
+       "age_days": 90
       },
       {
        "ticker": "META",
@@ -212,7 +212,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 89
+       "age_days": 90
       }
      ]
     }
@@ -244,7 +244,7 @@
         "0001045810-26-000101",
         "0001045810-26-000101"
        ],
-       "age_days": 64
+       "age_days": 65
       },
       {
        "ticker": "AMD",
@@ -258,7 +258,7 @@
         "0000002488-26-000191",
         "0000002488-26-000191"
        ],
-       "age_days": 93
+       "age_days": 94
       },
       {
        "ticker": "AVGO",
@@ -272,7 +272,7 @@
         "0001730168-26-000094",
         "0001730168-26-000094"
        ],
-       "age_days": 57
+       "age_days": 58
       },
       {
        "ticker": "MU",
@@ -286,7 +286,7 @@
         "0000723125-26-000044",
         "0000723125-26-000044"
        ],
-       "age_days": 25
+       "age_days": 26
       }
      ]
     }
@@ -297,23 +297,23 @@
     "name": "Magnificent Seven concentration",
     "weight": 0.2,
     "unit": "percent of S&P 500",
-    "value": 31.9573,
+    "value": 31.8162,
     "score": 75,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 31.95726,
+     "value": 31.81624,
      "source": "SPY daily holdings (official S&P 500 weights)",
-     "holdings_as_of": "As of 24-Dec-2026",
+     "holdings_as_of": "As of 28-Dec-2026",
      "weights": {
-      "AAPL": 7.846496,
-      "MSFT": 5.412785,
-      "NVDA": 5.339088,
-      "AMZN": 4.214623,
-      "GOOGL": 2.693902,
-      "META": 2.548934,
-      "GOOG": 2.167393,
-      "TSLA": 1.734039
+      "AAPL": 7.81535,
+      "MSFT": 5.387562,
+      "NVDA": 5.348196,
+      "AMZN": 4.2186,
+      "GOOGL": 2.672786,
+      "META": 2.52597,
+      "GOOG": 2.144963,
+      "TSLA": 1.702813
      },
      "members": 503
     }
@@ -382,29 +382,29 @@
     "name": "Earnings estimate revisions",
     "weight": 0.1,
     "unit": "percent",
-    "value": 12.6396,
+    "value": 12.5765,
     "score": 0,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 12.639574,
-     "collected_on": "2026-12-28",
+     "value": 12.576477,
+     "collected_on": "2026-12-29",
      "companies": {
       "MSFT": {
-       "ntm_now": 22.161892,
-       "ntm_90d_ago": 20.715335,
-       "revision_pct": 6.983028,
+       "ntm_now": 22.17171,
+       "ntm_90d_ago": 20.746807,
+       "revision_pct": 6.868058,
        "fy0_end": "2027-06-30",
        "same_fiscal_year_revision_pct": {
-        "0y": 1.633475,
-        "+1y": 2.895305
+        "0y": 1.622746,
+        "+1y": 2.528565
        },
        "analysts": 33
       },
       "NVDA": {
-       "ntm_now": 15.98974,
-       "ntm_90d_ago": 13.516707,
-       "revision_pct": 18.29612,
+       "ntm_now": 16.008883,
+       "ntm_90d_ago": 13.534174,
+       "revision_pct": 18.284896,
        "fy0_end": "2027-01-31",
        "same_fiscal_year_revision_pct": {
         "0y": 3.71758,
@@ -604,10 +604,10 @@
   ],
   "price_change_only_count": 111,
   "check_against_official": {
-   "reconstructed_latest": 32.845291,
+   "reconstructed_latest": 32.799266,
    "reconstructed_month": "2026-11",
-   "official_today": 31.95726
+   "official_today": 31.81624
   }
  },
- "taken_at_utc": "2026-12-28T23:29:50+00:00"
+ "taken_at_utc": "2026-12-29T20:56:41+00:00"
 }
