@@ -3,7 +3,7 @@
  "model_version": "1.0.0",
  "research_version": "1.0.0-R",
  "current": {
-  "as_of_date": "2026-12-31",
+  "as_of_date": "2027-01-01",
   "research": {
    "version": "1.0.0-R",
    "abi": 52.5,
@@ -63,7 +63,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "AMZN",
@@ -82,7 +82,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "GOOGL",
@@ -101,7 +101,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "META",
@@ -120,7 +120,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 92
+       "age_days": 93
       }
      ]
     }
@@ -155,7 +155,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "AMZN",
@@ -174,7 +174,7 @@
         "reported",
         "reported"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "GOOGL",
@@ -193,7 +193,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 92
+       "age_days": 93
       },
       {
        "ticker": "META",
@@ -212,7 +212,7 @@
         "reported",
         "year-to-date 272.0 days minus the previous"
        ],
-       "age_days": 92
+       "age_days": 93
       }
      ]
     }
@@ -244,7 +244,7 @@
         "0001045810-26-000101",
         "0001045810-26-000101"
        ],
-       "age_days": 67
+       "age_days": 68
       },
       {
        "ticker": "AMD",
@@ -258,7 +258,7 @@
         "0000002488-26-000191",
         "0000002488-26-000191"
        ],
-       "age_days": 96
+       "age_days": 97
       },
       {
        "ticker": "AVGO",
@@ -272,7 +272,7 @@
         "0001730168-26-000094",
         "0001730168-26-000094"
        ],
-       "age_days": 60
+       "age_days": 61
       },
       {
        "ticker": "MU",
@@ -286,7 +286,7 @@
         "0000723125-26-000044",
         "0000723125-26-000044"
        ],
-       "age_days": 28
+       "age_days": 29
       }
      ]
     }
@@ -324,33 +324,33 @@
     "name": "Valuation premium vs own 10-year history",
     "weight": 0.15,
     "unit": "percent",
-    "value": -41.4094,
+    "value": -42.0966,
     "score": 0,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": -41.409391,
+     "value": -42.096595,
      "companies": {
       "NVDA": {
        "status": "OK",
-       "pe": 14.679914,
-       "baseline_pe": 58.222774,
+       "pe": 14.484426,
+       "baseline_pe": 57.884972,
        "baseline_months": 120,
-       "premium_pct": -74.786646
+       "premium_pct": -74.977226
       },
       "MSFT": {
        "status": "OK",
-       "pe": 24.121608,
-       "baseline_pe": 33.924267,
+       "pe": 23.867954,
+       "baseline_pe": 33.874208,
        "baseline_months": 120,
-       "premium_pct": -28.895712
+       "premium_pct": -29.539448
       },
       "AVGO": {
        "status": "OK",
-       "pe": 42.286789,
-       "baseline_pe": 53.2216,
-       "baseline_months": 111,
-       "premium_pct": -20.545814
+       "pe": 41.552095,
+       "baseline_pe": 53.117408,
+       "baseline_months": 112,
+       "premium_pct": -21.773111
       }
      },
      "companies_used": 3,
@@ -363,14 +363,14 @@
     "name": "Nasdaq-100 breadth",
     "weight": 0.1,
     "unit": "percent of members",
-    "value": 53.0612,
+    "value": 50.0,
     "score": 75,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 53.061224,
-     "date": "2026-12-30",
-     "above": 52,
+     "value": 50.0,
+     "date": "2026-12-31",
+     "above": 49,
      "members_counted": 98,
      "members_listed": 101,
      "survivorship": "today's Nasdaq-100 members"
@@ -382,18 +382,18 @@
     "name": "Earnings estimate revisions",
     "weight": 0.1,
     "unit": "percent",
-    "value": 12.5654,
+    "value": 12.5599,
     "score": 0,
     "status": "OK",
     "detail": {
      "status": "OK",
-     "value": 12.565415,
-     "collected_on": "2026-12-31",
+     "value": 12.559906,
+     "collected_on": "2027-01-01",
      "companies": {
       "MSFT": {
-       "ntm_now": 22.194691,
-       "ntm_90d_ago": 20.768265,
-       "revision_pct": 6.868296,
+       "ntm_now": 22.206182,
+       "ntm_90d_ago": 20.778995,
+       "revision_pct": 6.868415,
        "fy0_end": "2027-06-30",
        "same_fiscal_year_revision_pct": {
         "0y": 1.622746,
@@ -402,9 +402,9 @@
        "analysts": 33
       },
       "NVDA": {
-       "ntm_now": 16.047171,
-       "ntm_90d_ago": 13.569108,
-       "revision_pct": 18.262534,
+       "ntm_now": 16.066315,
+       "ntm_90d_ago": 13.586575,
+       "revision_pct": 18.251397,
        "fy0_end": "2027-01-31",
        "same_fiscal_year_revision_pct": {
         "0y": 3.71758,
@@ -425,7 +425,7 @@
   "last": "2026-12",
   "correlations": {
    "qqq_3m": {
-    "spearman": 0.017,
+    "spearman": 0.016,
     "interval_90": [
      -0.095,
      0.164
@@ -449,12 +449,12 @@
     "months": 125
    },
    "qqq_maxdd_12m": {
-    "spearman": 0.334,
+    "spearman": 0.325,
     "interval_90": [
-     0.042,
-     0.58
+     0.035,
+     0.578
     ],
-    "months": 124
+    "months": 125
    },
    "soxx_12m": {
     "spearman": 0.506,
@@ -492,9 +492,9 @@
      43.06,
      73.61
     ],
-    "qqq_12m": 27.94,
-    "qqq_maxdd_12m": -14.43,
-    "soxx_12m": 62.53
+    "qqq_12m": 27.9,
+    "qqq_maxdd_12m": -14.6,
+    "soxx_12m": 62.46
    }
   },
   "qqq_drawdowns_20pct": [
@@ -609,5 +609,5 @@
    "official_today": 31.650667
   }
  },
- "taken_at_utc": "2026-12-31T20:40:24+00:00"
+ "taken_at_utc": "2027-01-01T20:59:23+00:00"
 }

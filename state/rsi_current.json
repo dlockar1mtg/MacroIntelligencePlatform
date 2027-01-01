@@ -1,8 +1,8 @@
 {
  "as_of_month": "2026-12",
  "model_version": "2.0.0",
- "rsi": -0.26,
- "rsi_unsuppressed": -0.26,
+ "rsi": -0.2618,
+ "rsi_unsuppressed": -0.2618,
  "band": "EXPANSION",
  "coverage": 1.0,
  "headline_status": "PUBLISHED",
@@ -29,7 +29,7 @@
   },
   "market": {
    "weight": 0.1,
-   "score": 0.3374,
+   "score": 0.3193,
    "coverage": 1.0
   },
   "consumer": {
@@ -97,7 +97,7 @@
    "unit": "10-year minus 3-month, percentage points",
    "within_weight": 0.5,
    "system_weight": 0.25,
-   "value": 0.5905,
+   "value": 0.5977,
    "score": 0.0,
    "observation_month": "2026-12",
    "status": "FLOORED_AFTER_INVERSION",
@@ -182,11 +182,11 @@
    "unit": "S&P 500 month-end close vs its 10-month average, %",
    "within_weight": 1.0,
    "system_weight": 0.1,
-   "value": -1.6871,
-   "score": 0.3374,
+   "value": -1.5963,
+   "score": 0.3193,
    "observation_month": "2026-12",
    "status": "OK",
-   "contribution": 0.0337,
+   "contribution": 0.0319,
    "anchors": {
     "expansion": 5.0,
     "stress": -5.0
